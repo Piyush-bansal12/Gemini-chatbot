@@ -4,5 +4,5 @@ import react from '@vitejs/plugin-react'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-   base: '/Gemini-chatbot/',   // <-- IMPORTANT
+   base: "/Gemini-chatbot/",  // 👈 your repo name here  // <-- IMPORTANT
 })
